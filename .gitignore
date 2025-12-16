@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# ML
+*.pt
+*.pth
+*.h5
+*.onnx
+
+# Data
+data/
+*.csv
+*.mp4
+*.avi
+
+# OS
+.DS_Store
+Thumbs.db
